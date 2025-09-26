@@ -1,0 +1,5 @@
+C:\Users\bsnop\Downloads\assignment2-example-solution\assignment2\Server\CLI\obj\Debug\net10.0\CLI.csproj.AssemblyReference.cache
+C:\Users\bsnop\Downloads\assignment2-example-solution\assignment2\Server\CLI\obj\Debug\net10.0\CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bsnop\Downloads\assignment2-example-solution\assignment2\Server\CLI\obj\Debug\net10.0\CLI.AssemblyInfoInputs.cache
+C:\Users\bsnop\Downloads\assignment2-example-solution\assignment2\Server\CLI\obj\Debug\net10.0\CLI.AssemblyInfo.cs
+C:\Users\bsnop\Downloads\assignment2-example-solution\assignment2\Server\CLI\obj\Debug\net10.0\CLI.csproj.CoreCompileInputs.cache
